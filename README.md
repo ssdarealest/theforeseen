@@ -1,2 +1,2 @@
 # theforeseen
-nOonefiars THet Ruth
+once remains, every remains
